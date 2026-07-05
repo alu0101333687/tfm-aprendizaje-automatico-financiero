@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+vectorbt
+matplotlib
+pyyaml
+pyarrow
+scikit-learn

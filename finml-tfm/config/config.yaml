@@ -1,0 +1,18 @@
+data:
+  tickers:
+    index: SPY
+    bonds: AGG
+    gold: GLD
+    value: VTV
+    growth: VUG
+    bonds_long: TLT
+    bonds_mid: IEF
+    cash: SHY
+  start_date: "2005-01-01"
+  end_date: "2024-12-31"
+  price_field: "Adj Close"   # intentará usarlo; si no existe, usa Close
+  min_coverage: 0.97         # porcentaje mínimo de días con dato por ticker
+
+paths:
+  processed_dir: "data/processed"
+  prices_file: "prices.parquet"
